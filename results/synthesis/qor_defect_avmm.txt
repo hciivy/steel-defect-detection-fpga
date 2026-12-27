@@ -1,0 +1,10 @@
+top        defect_avmm (up to 640x480, NP = 1, constraint 10.0 ns)
+ALM                          1,803 / 41,910 ( 4 % )
+Registers                    1909
+DSP                          7 / 112 ( 6 % )
+Block memory bits            2,492,928 / 5,662,720 ( 44 % )
+Fmax Slow 85C (MHz)          104.58
+Setup slack Slow 85C (ns)    0.438
+classifier_seq ALM           590.0
+classifier_seq registers     825
+classifier_seq DSP           1

@@ -1,0 +1,18 @@
+{
+ "_note": "Sheet level rule, reject_score = median oracle score, FA:FR = 3:1",
+ "severity": {
+  "crazing": 1,
+  "inclusion": 3,
+  "patches": 2,
+  "pitted_surface": 2,
+  "rolled-in_scale": 2,
+  "scratches": 3
+ },
+ "severity_unknown": "max",
+ "center_frac": 0.5,
+ "w_center": 2.0,
+ "w_border": 1.0,
+ "reject_score": 28.0,
+ "cost_false_accept": 3.0,
+ "cost_false_reject": 1.0
+}

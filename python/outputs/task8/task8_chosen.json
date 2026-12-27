@@ -1,0 +1,67 @@
+{
+ "final": {
+  "cost_ratio": 3.0,
+  "config": "A: tune t1,t2",
+  "t1": -1495.0,
+  "t2": 0.0,
+  "sys_rs": 28.0
+ },
+ "chosen_by_cost_ratio": {
+  "1": {
+   "A": {
+    "t1": -195.0,
+    "t2": 0.0,
+    "sys_rs": 28.0
+   },
+   "B": {
+    "t1": -428.0,
+    "t2": 0.0,
+    "sys_rs": 26.0
+   }
+  },
+  "3": {
+   "A": {
+    "t1": -1495.0,
+    "t2": 0.0,
+    "sys_rs": 28.0
+   },
+   "B": {
+    "t1": -428.0,
+    "t2": 0.0,
+    "sys_rs": 21.718775510204082
+   }
+  },
+  "10": {
+   "A": {
+    "t1": -4113.0,
+    "t2": 0.0,
+    "sys_rs": 28.0
+   },
+   "B": {
+    "t1": 621.0,
+    "t2": 0.0,
+    "sys_rs": 8.0
+   }
+  }
+ },
+ "t1_band": 0.1,
+ "config": {
+  "_note": "Sheet level rule, reject_score = median oracle score, FA:FR = 3:1",
+  "severity": {
+   "crazing": 1,
+   "inclusion": 3,
+   "patches": 2,
+   "pitted_surface": 2,
+   "rolled-in_scale": 2,
+   "scratches": 3
+  },
+  "severity_unknown": "max",
+  "center_frac": 0.5,
+  "w_center": 2.0,
+  "w_border": 1.0,
+  "reject_score": 28.0,
+  "cost_false_accept": 3.0,
+  "cost_false_reject": 1.0
+ },
+ "note": "thresholds in integer logit units of the current quantization (W8A8, FB=4)"
+}

@@ -1,0 +1,68 @@
+TASK 9 - 360 images / 5760 blocks (seed 0 test set, outputs = RTL, bit-exact)
+
+Accuracy:
+  images / blocks                  360 / 5760
+  defective block share (ground truth) 0.6377
+  P1 precision                     0.8897
+  P1 recall                        0.7906
+  P1 F1                            0.8372
+  P1 accuracy                      0.8040
+  P2 accuracy (oracle)             0.9632
+  P2 F1 macro (oracle)             0.9626
+  end-to-end accuracy              0.7918
+
+Recall per class:
+          class  blocks  P1 recall (not dropped by gating)  P2 recall (oracle)  E2E recall
+        crazing     689                              0.730               0.984       0.720
+      inclusion     518                              0.614               0.929       0.575
+        patches     653                              0.916               0.965       0.885
+ pitted_surface     870                              0.924               0.947       0.903
+rolled-in_scale     522                              0.628               0.998       0.626
+      scratches     421                              0.838               0.960       0.829
+      no defect    2087                              0.828                 NaN       0.828
+
+End-to-end confusion matrix (rows = truth, columns = prediction):
+                 no defect  crazing  inclusion  patches  pitted_surface  rolled-in_scale  scratches
+no defect             1727      156         38       44              44               51         27
+crazing                186      496          0        6               0                1          0
+inclusion              200        1        298        5               7                0          7
+patches                 55        6          4      578               9                0          1
+pitted_surface          66        0         11        4             786                0          3
+rolled-in_scale        194        1          0        0               0              327          0
+scratches               68        0          4        0               0                0        349
+
+Gating:
+  Pass 2 runs on 56.7% of blocks (truly defective: 63.8%)
+  MAC / block: 471.5 (gating) vs 624 (always on) -> -24.4%
+  Classifier cycles / block: 564.6 vs 747 -> -24.4%
+  The classifier is busy 1.88% of the time (feature extraction takes 30003 cycles / block)
+  Gating lowers classifier activity but not latency (hidden behind feature extraction)
+
+Throughput:
+    image  blocks  cycles / image  time @ 100 MHz (ms)  images / s  pixels / cycle  dynamic energy / image (uJ, 22.5 mW)
+  200x200      16          480795                4.808     207.989           0.083                               108.179
+  520x310      77         2310978               23.110      43.272           0.070                               519.970
+  640x480     130         3901137               39.011      25.634           0.079                               877.756
+1920x1080     858        25743321              257.433       3.885           0.081                              5792.247
+
+PPA:
+  Device                                       Cyclone V 5CSXFC6D6F31C6 (DE10-Standard)
+  ALM                                          1320 / 41910 (3.1%)
+  Registers                                    1305
+  DSP                                          9 / 112 (8.0%)
+  Block RAM (bit)                              0
+  Fmax (Slow 1100mV 85C)                       109.53 MHz
+  Setup / hold slack @ 10 ns                   +0.870 / +0.226 ns
+  Core dynamic power @ 100 MHz                 22.50 mW (vectorless 12.5%, low confidence)
+    classifier_seq / hw16q_feat / hw16q_pack   7.94 / 6.98 / 3.04 mW
+  Static power (whole chip)                    411.36 mW
+  I/O                                          8.45 mW
+  Total                                        442.30 mW
+
+Task 8 (test split, FA:FR = 3):
+  RTL default                  cost     91  FA  29  FR   4  oracle match 81.7%
+  A: tune t1,t2                cost     52  FA   7  FR  31  oracle match 78.9%
+  B: + sys_rs                  cost     57  FA  10  FR  27  oracle match 79.4%
+  reject all                   cost     85  FA   0  FR  85  oracle match 52.8%
+  accept all                   cost    285  FA  95  FR   0  oracle match 47.2%
+

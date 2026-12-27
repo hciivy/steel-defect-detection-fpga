@@ -1,0 +1,10 @@
+metric,value
+images / blocks,360 / 5760
+defective block share (ground truth),0.6376736111111111
+P1 precision,0.8897058823529411
+P1 recall,0.79063435883474
+P1 F1,0.8372495314977656
+P1 accuracy,0.8039930555555556
+P2 accuracy (oracle),0.9632453035665668
+P2 F1 macro (oracle),0.9626394961884438
+end-to-end accuracy,0.7918402777777778

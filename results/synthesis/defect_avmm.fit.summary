@@ -1,0 +1,20 @@
+Fitter Status : Successful - Fri Dec  4 18:40:35 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : defect_avmm
+Top-level Entity Name : defect_avmm
+Family : Cyclone V
+Device : 5CSXFC6D6F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 1,803 / 41,910 ( 4 % )
+Total registers : 1909
+Total pins : 1 / 499 ( < 1 % )
+Total virtual pins : 91
+Total block memory bits : 2,492,928 / 5,662,720 ( 44 % )
+Total RAM Blocks : 308 / 553 ( 56 % )
+Total DSP Blocks : 7 / 112 ( 6 % )
+Total HSSI RX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA RX Deserializers : 0 / 9 ( 0 % )
+Total HSSI TX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA TX Serializers : 0 / 9 ( 0 % )
+Total PLLs : 0 / 15 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )

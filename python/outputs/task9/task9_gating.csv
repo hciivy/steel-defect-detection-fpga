@@ -1,0 +1,7 @@
+metric,with gating,always Pass 2,note
+blocks running Pass 2,0.5666666666666667,1.0,
+blocks running Pass 2 without a defect (P1 FP),0.0625,0.3623263888888889,
+defective blocks dropped by gating (P1 FN),0.13350694444444444,0.0,running Pass 2 anyway would not recover them: when o1 <= 0 the final result is no defect by specification
+MAC / block,471.4666666666667,624.0,-24.4%
+classifier cycles / block,564.5666666666666,747.0,-24.4%
+classifier busy share of a block period,0.01881700718817007,0.024897510248975102,"the classifier overlaps feature extraction, throughput is unaffected"

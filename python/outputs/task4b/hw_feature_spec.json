@@ -1,0 +1,51 @@
+{
+ "N": 2500,
+ "mu": "(S1 * 429497 + 2^29) >> 30",
+ "lbp": "3x3 integer, >=, edge replicate, uniform 10 bins",
+ "lod": "e*2^FB + the FB bits after the leading one, 0 -> 0",
+ "export_fb": 4,
+ "bits": {
+  "S1": {
+   "spec_bits": 20,
+   "signed": false,
+   "max_abs": 637382,
+   "bits_needed_measured": 20
+  },
+  "A2": {
+   "spec_bits": 26,
+   "signed": false,
+   "max_abs": 19030753,
+   "bits_needed_measured": 25
+  },
+  "A3": {
+   "spec_bits": 33,
+   "signed": true,
+   "max_abs": 1344142145,
+   "bits_needed_measured": 32
+  },
+  "A4": {
+   "spec_bits": 40,
+   "signed": false,
+   "max_abs": 260394189951,
+   "bits_needed_measured": 38
+  },
+  "GX": {
+   "spec_bits": 20,
+   "signed": false,
+   "max_abs": 50170,
+   "bits_needed_measured": 16
+  },
+  "GY": {
+   "spec_bits": 20,
+   "signed": false,
+   "max_abs": 45433,
+   "bits_needed_measured": 16
+  },
+  "LBP": {
+   "spec_bits": 12,
+   "signed": false,
+   "max_abs": 2342,
+   "bits_needed_measured": 12
+  }
+ }
+}

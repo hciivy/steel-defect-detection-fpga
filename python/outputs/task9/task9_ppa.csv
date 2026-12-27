@@ -1,0 +1,13 @@
+item,value
+Device,Cyclone V 5CSXFC6D6F31C6 (DE10-Standard)
+ALM,1320 / 41910 (3.1%)
+Registers,1305
+DSP,9 / 112 (8.0%)
+Block RAM (bit),0
+Fmax (Slow 1100mV 85C),109.53 MHz
+Setup / hold slack @ 10 ns,+0.870 / +0.226 ns
+Core dynamic power @ 100 MHz,"22.50 mW (vectorless 12.5%, low confidence)"
+  classifier_seq / hw16q_feat / hw16q_pack,7.94 / 6.98 / 3.04 mW
+Static power (whole chip),411.36 mW
+I/O,8.45 mW
+Total,442.30 mW
